@@ -1,0 +1,9 @@
+{
+  "cdecl": {
+    "runtime.morestack_noctxt": "void func()",
+    "runtime.morestack": "void func()",
+    "runtime.newproc": "void func(void*)",
+    "runtime.convTstring": "void* func(string)",
+    "runtime.memequal": "bool func(void*, void*, size_t)"
+  }
+}
